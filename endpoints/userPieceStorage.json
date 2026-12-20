@@ -1,0 +1,1 @@
+[{"method":"POST","path":"/magica/api/userPieceStorage/save","content_type":"application/json;charset=UTF-8","count":13,"sample_query":"[]","sample_request":"{\"setNum\":1,\"name\":\"Per&Misc\"}","sample_response_keys":"[\"resultCode\",\"userPieceStorageList\"]","sample_response":"{\"resultCode\":\"success\"}"}]

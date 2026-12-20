@@ -1,0 +1,1 @@
+[{"method":"POST","path":"/magica/api/userItem/use","content_type":"application/json;charset=UTF-8","count":2175,"sample_query":"[]","sample_request":"{\"itemId\":\"CURE_AP\",\"num\":1}","sample_response_keys":"[\"resultCode\",\"userItemList\",\"userStatusList\"]","sample_response":"{\"resultCode\":\"success\"}"}]

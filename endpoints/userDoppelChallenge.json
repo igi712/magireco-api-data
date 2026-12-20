@@ -1,0 +1,1 @@
+[{"method":"POST","path":"/magica/api/userDoppelChallenge/receive","content_type":"application/json;charset=UTF-8","count":466,"sample_query":"[]","sample_request":"{\"challengeId\":100114}","sample_response_keys":"[\"userGiftList\"]","sample_response":"{}"}]

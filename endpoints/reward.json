@@ -1,0 +1,1 @@
+[{"method":"POST","path":"/magica/api/reward/receive/serial","content_type":"application/json;charset=UTF-8","count":4,"sample_query":"[]","sample_request":"{\"serial\":\"B8XHEQ2RRKWE\"}","sample_response_keys":"[\"resultCode\"]","sample_response":"{\"resultCode\":\"success\"}"}]

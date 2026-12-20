@@ -1,0 +1,1 @@
+[{"method":"POST","path":"/magica/api/userLive2d/set","content_type":"application/json;charset=UTF-8","count":47,"sample_query":"[]","sample_request":"{\"charaId\":2005,\"live2dId\":\"88\"}","sample_response_keys":"[\"resultCode\",\"userCharaList\"]","sample_response":"{\"resultCode\":\"success\"}"}]

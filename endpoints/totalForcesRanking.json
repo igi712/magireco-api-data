@@ -1,0 +1,1 @@
+[{"method":"GET","path":"/magica/api/totalForcesRanking/getRanking","content_type":"application/json;charset=UTF-8","count":325,"sample_query":"[]","sample_request":"","sample_response_keys":"[\"bottomForces\",\"resultCode\"]","sample_response":"{\"bottomForces\":3870915,\"resultCode\":\"success\"}"}]

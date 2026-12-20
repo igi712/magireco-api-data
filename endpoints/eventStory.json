@@ -1,0 +1,1 @@
+[{"method":"POST","path":"/magica/api/eventStory/unlock","content_type":"application/json;charset=UTF-8","count":303,"sample_query":"[]","sample_request":"{\"campaignId\":1017}","sample_response_keys":"[\"userItemList\",\"userQuestAdventureList\"]","sample_response":"{}"}]

@@ -1,0 +1,338 @@
+{
+  "source_db": "puella-historia-server.sqlite",
+  "meta": {
+    "total_rows": "293218",
+    "bad_rows": "0",
+    "skipped_logger": "1",
+    "skipped_html": "120",
+    "non_json_rows": "56",
+    "min_datetime": "2024-06-05 17:15:16",
+    "max_datetime": "2024-08-02 03:09:50"
+  },
+  "dropped_collections": [
+    "UserRegularEventGroupBattleResult",
+    "damage",
+    "gachaDraw",
+    "gachaHistory",
+    "groupMember",
+    "present",
+    "savedResult",
+    "stamp",
+    "totalRanking",
+    "turn"
+  ],
+  "kept_all_variants_collections": [
+    "bossInfo",
+    "campaign",
+    "gachaAnimationMeta",
+    "gachaProbability",
+    "magiRepo",
+    "result"
+  ],
+  "master": {
+    "arenaBattleFreeRankClass": {
+      "raw_rows": 36,
+      "clean_rows": 36,
+      "size_mb": 0.048
+    },
+    "atbEnhancementCell": {
+      "raw_rows": 88,
+      "clean_rows": 72,
+      "size_mb": 0.026
+    },
+    "beforeCloseEvent": {
+      "raw_rows": 5,
+      "clean_rows": 5,
+      "size_mb": 0.003
+    },
+    "bestRecord": {
+      "raw_rows": 3,
+      "clean_rows": 3,
+      "size_mb": 0.0
+    },
+    "bossInfo": {
+      "raw_rows": 672,
+      "clean_rows": 672,
+      "size_mb": 0.165
+    },
+    "campaign": {
+      "raw_rows": 87,
+      "clean_rows": 87,
+      "size_mb": 0.038
+    },
+    "campaignStory": {
+      "raw_rows": 92,
+      "clean_rows": 43,
+      "size_mb": 0.013
+    },
+    "card": {
+      "raw_rows": 2858,
+      "clean_rows": 525,
+      "size_mb": 1.705
+    },
+    "challenge": {
+      "raw_rows": 1180,
+      "clean_rows": 1180,
+      "size_mb": 0.504
+    },
+    "chapter": {
+      "raw_rows": 52,
+      "clean_rows": 52,
+      "size_mb": 0.009
+    },
+    "chara": {
+      "raw_rows": 3775,
+      "clean_rows": 230,
+      "size_mb": 1.977
+    },
+    "charaEnhancementCell": {
+      "raw_rows": 44832,
+      "clean_rows": 23248,
+      "size_mb": 21.486
+    },
+    "doppel": {
+      "raw_rows": 217,
+      "clean_rows": 217,
+      "size_mb": 0.145
+    },
+    "emblemReward": {
+      "raw_rows": 5,
+      "clean_rows": 5,
+      "size_mb": 0.001
+    },
+    "enemy": {
+      "raw_rows": 101,
+      "clean_rows": 101,
+      "size_mb": 0.067
+    },
+    "event": {
+      "raw_rows": 24,
+      "clean_rows": 23,
+      "size_mb": 0.007
+    },
+    "eventStory": {
+      "raw_rows": 571,
+      "clean_rows": 184,
+      "size_mb": 0.321
+    },
+    "eventWitchChara": {
+      "raw_rows": 6,
+      "clean_rows": 6,
+      "size_mb": 0.001
+    },
+    "formationSheet": {
+      "raw_rows": 20,
+      "clean_rows": 20,
+      "size_mb": 0.035
+    },
+    "gachaAnimationMeta": {
+      "raw_rows": 156,
+      "clean_rows": 156,
+      "size_mb": 0.029
+    },
+    "gachaBoxSet": {
+      "raw_rows": 170,
+      "clean_rows": 158,
+      "size_mb": 0.051
+    },
+    "gachaKind": {
+      "raw_rows": 3,
+      "clean_rows": 3,
+      "size_mb": 0.001
+    },
+    "gachaProbability": {
+      "raw_rows": 66,
+      "clean_rows": 66,
+      "size_mb": 12.417
+    },
+    "gachaSchedule": {
+      "raw_rows": 35,
+      "clean_rows": 19,
+      "size_mb": 1.61
+    },
+    "gift": {
+      "raw_rows": 313,
+      "clean_rows": 105,
+      "size_mb": 0.011
+    },
+    "gradeReward": {
+      "raw_rows": 15,
+      "clean_rows": 15,
+      "size_mb": 0.002
+    },
+    "groupRankingReward": {
+      "raw_rows": 5,
+      "clean_rows": 5,
+      "size_mb": 0.001
+    },
+    "groupReward": {
+      "raw_rows": 3,
+      "clean_rows": 3,
+      "size_mb": 0.001
+    },
+    "item": {
+      "raw_rows": 2674,
+      "clean_rows": 1325,
+      "size_mb": 0.487
+    },
+    "limitedChallengeGroup": {
+      "raw_rows": 11,
+      "clean_rows": 11,
+      "size_mb": 0.002
+    },
+    "live2d": {
+      "raw_rows": 888,
+      "clean_rows": 888,
+      "size_mb": 0.094
+    },
+    "loginBonus": {
+      "raw_rows": 70,
+      "clean_rows": 70,
+      "size_mb": 0.017
+    },
+    "loginBonusCampaign": {
+      "raw_rows": 19,
+      "clean_rows": 19,
+      "size_mb": 0.005
+    },
+    "magiRepo": {
+      "raw_rows": 389,
+      "clean_rows": 389,
+      "size_mb": 0.033
+    },
+    "memberRankingReward": {
+      "raw_rows": 8,
+      "clean_rows": 8,
+      "size_mb": 0.002
+    },
+    "npcHelp": {
+      "raw_rows": 109,
+      "clean_rows": 109,
+      "size_mb": 0.02
+    },
+    "patrolArea": {
+      "raw_rows": 22,
+      "clean_rows": 22,
+      "size_mb": 0.036
+    },
+    "piece": {
+      "raw_rows": 2310,
+      "clean_rows": 1038,
+      "size_mb": 1.784
+    },
+    "puellaStory": {
+      "raw_rows": 13,
+      "clean_rows": 6,
+      "size_mb": 0.014
+    },
+    "questBattle": {
+      "raw_rows": 5931,
+      "clean_rows": 5735,
+      "size_mb": 5.263
+    },
+    "regularEvent": {
+      "raw_rows": 4,
+      "clean_rows": 4,
+      "size_mb": 0.012
+    },
+    "rentalPieceSet": {
+      "raw_rows": 5,
+      "clean_rows": 5,
+      "size_mb": 0.035
+    },
+    "result": {
+      "raw_rows": 592,
+      "clean_rows": 592,
+      "size_mb": 0.026
+    },
+    "reward": {
+      "raw_rows": 1,
+      "clean_rows": 1,
+      "size_mb": 0.0
+    },
+    "rewardPiece": {
+      "raw_rows": 6,
+      "clean_rows": 6,
+      "size_mb": 0.022
+    },
+    "section": {
+      "raw_rows": 2346,
+      "clean_rows": 1582,
+      "size_mb": 1.492
+    },
+    "sectionStill": {
+      "raw_rows": 87,
+      "clean_rows": 87,
+      "size_mb": 0.011
+    },
+    "shop": {
+      "raw_rows": 82,
+      "clean_rows": 22,
+      "size_mb": 0.409
+    },
+    "shopItem": {
+      "raw_rows": 12610,
+      "clean_rows": 12411,
+      "size_mb": 5.126
+    },
+    "subjugationReward": {
+      "raw_rows": 5,
+      "clean_rows": 5,
+      "size_mb": 0.001
+    },
+    "switchNpc": {
+      "raw_rows": 1,
+      "clean_rows": 1,
+      "size_mb": 0.0
+    },
+    "title": {
+      "raw_rows": 1028,
+      "clean_rows": 980,
+      "size_mb": 0.168
+    }
+  },
+  "quest_battles": {
+    "raw_rows": 23331,
+    "arena_empty_id_rows": 3098,
+    "clean_rows": 5441,
+    "size_mb": 146.487
+  },
+  "quest_drops": {
+    "raw_rows": 12972,
+    "distinct_battles": 5442,
+    "size_mb": 2.403
+  },
+  "endpoint_extras": {
+    "rows": 3696,
+    "size_mb": 2.765
+  },
+  "endpoints": {
+    "rows": 735,
+    "size_mb": 1.294
+  },
+  "total_size_mb": 208.71,
+  "split": {
+    "threshold_kb": 950,
+    "max_kb": 900,
+    "files_split": {
+      "master/card.json": 6,
+      "master/chara.json": 6,
+      "master/charaEnhancementCell.json": 230,
+      "master/gachaProbability.json": 66,
+      "master/gachaSchedule.json": 19,
+      "master/piece.json": 8,
+      "master/questBattle.json": 41,
+      "master/section.json": 14,
+      "master/shopItem.json": 25,
+      "quest_battles_by_id.jsonl": 189,
+      "quest_drops_by_battle.json": 40,
+      "endpoint_extras.jsonl": 19,
+      "endpoints.json": 35
+    },
+    "total_files": 742,
+    "total_size_mb": 208.67,
+    "max_file": "master\\gachaSchedule\\gacha_2052.json",
+    "max_file_kb": 1454.4,
+    "files_over_1mb": 1
+  }
+}

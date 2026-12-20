@@ -1,0 +1,2 @@
+{"path":"/magica/api/reward/receive/serial","count":2,"data":{"messageType":"OUT_OF_TERM","resultCode":"success"}}
+{"path":"/magica/api/reward/receive/serial","count":1,"data":{"messageType":"DUPLICATE","resultCode":"success"}}

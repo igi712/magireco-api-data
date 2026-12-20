@@ -1,0 +1,5 @@
+{"path":"/magica/api/user/create","count":1,"data":{"currentPlatform":"ANDROID","forceClearCache":false,"resourceUpdated":false}}
+{"path":"/magica/api/user/transfer","count":113,"data":{"errorTxt":"国コードが一致しません","resultCode":"error","title":"データ引き継ぎ"}}
+{"path":"/magica/api/user/transfer","count":31,"data":{"errorTxt":"引き継ぎ用IDかパスワードに誤りがあります","resultCode":"error","title":"データ引き継ぎ"}}
+{"path":"/magica/api/user/transfer","count":24,"data":{"resultCode":"error"}}
+{"path":"/magica/api/user/transfer","count":3,"data":{"errorTxt":"既に引き継ぎ済のため中止しました","resultCode":"error","title":"データ引き継ぎ"}}

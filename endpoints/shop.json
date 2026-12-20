@@ -1,0 +1,1 @@
+[{"method":"POST","path":"/magica/api/shop/buy","content_type":"application/json;charset=UTF-8","count":1176,"sample_query":"[]","sample_request":"{\"shopId\":1,\"shopItemId\":33394,\"num\":1}","sample_response_keys":"[\"resultCode\",\"userItemList\",\"userShopItemList\"]","sample_response":"{\"resultCode\":\"success\"}"}]
